@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "date": "2026-12-10",
+  "source_commit": "12a736944034477011fd688b25b9f9a6b1284250",
+  "mathematical_source_sha256": "2b89c0ffa46da4a9ada586b3564f7852fffa9db1952f5035fdff46d45ee70e80",
+  "platform": {
+    "os": "Linux",
+    "architecture": "x86_64",
+    "python": "3.12.14",
+    "lean_num_threads": 3
+  },
+  "lean": "leanprover/lean4:v4.35.0",
+  "compiler_commit": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+  "dependencies": [
+    {
+      "name": "mathlib",
+      "revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "source_clean": true
+    },
+    {
+      "name": "plausible",
+      "revision": "dfa4f38190d07c37e315953e08b90fe2d95b3c24",
+      "source_clean": true
+    },
+    {
+      "name": "LeanSearchClient",
+      "revision": "d6b4c7be5be75ec4917c873ac50c756dc1436372",
+      "source_clean": true
+    },
+    {
+      "name": "importGraph",
+      "revision": "a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93",
+      "source_clean": true
+    },
+    {
+      "name": "proofwidgets",
+      "revision": "df72b022e558978a1c50264cfc4d7fec86fa8e04",
+      "source_clean": true
+    },
+    {
+      "name": "aesop",
+      "revision": "4a174c490d8707121c4a9290800489f105d85e07",
+      "source_clean": true
+    },
+    {
+      "name": "Qq",
+      "revision": "dce0ad79c486cb1fb504af04f953c3466b0c6db8",
+      "source_clean": true
+    },
+    {
+      "name": "batteries",
+      "revision": "66e469188fe07963e5cf666c7d4433f45b8131c5",
+      "source_clean": true
+    },
+    {
+      "name": "Cli",
+      "revision": "c24fe6078c630e89b489bffe59b3e20ac30d12c8",
+      "source_clean": true
+    }
+  ],
+  "cache": {
+    "provider": "https://cache.mathlib.org/mathlib4-master",
+    "root_modules": "cloud-cache-roots.txt",
+    "root_count": 132,
+    "restored_modules": 3209,
+    "command": "lake exe cache get <modules listed in cloud-cache-roots.txt>",
+    "exit_status": 0,
+    "owned_artifacts_reused": false
+  },
+  "verification": {
+    "source_commit": "12a736944034477011fd688b25b9f9a6b1284250",
+    "command": "bash scripts/verify.sh",
+    "started_utc": "2026-12-10T12:50:02.122167+00:00",
+    "finished_utc": "2026-12-10T12:54:55.514843+00:00",
+    "elapsed_seconds": 293.393,
+    "exit_status": 0,
+    "LEAN_NUM_THREADS": 3,
+    "clean_owned_artifacts_before_run": true,
+    "dependency_restore_exit_status": 0,
+    "normal_build_jobs": 3382,
+    "production_modules_compiled": 157,
+    "solution_build_jobs": 3383,
+    "solution_declarations": 18,
+    "exact_type_consumers": 18,
+    "axiom_closures": 1445,
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_preservation": {
+    "mathematical_and_comparator_files_byte_identical_to_initial_upload": 159,
+    "verification_consumer_change": "Add explicit import CauchyMoments; no statement or proof edits."
+  },
+  "initial_attempt": {
+    "source_commit": "2af442e0fa402da39b5e1a324746f2cd2a32c66d",
+    "command": "bash scripts/verify.sh",
+    "started_utc": "2026-12-10T12:42:21.419059+00:00",
+    "finished_utc": "2026-12-10T12:47:15.983082+00:00",
+    "elapsed_seconds": 294.564,
+    "exit_status": 1,
+    "LEAN_NUM_THREADS": 3,
+    "clean_owned_artifacts_before_run": true,
+    "normal_build_exit_status": 0,
+    "solution_build_exit_status": 0,
+    "consumer_compilation_exit_status": 1,
+    "reason": "The verification consumer did not directly import the production root; library-wide axiom commands could not resolve declarations not re-exported by Solution.",
+    "repair_commit": "12a736944034477011fd688b25b9f9a6b1284250"
+  },
+  "checks_not_rerun": [
+    "Lake Comparator",
+    "Nanoda",
+    "standalone kernel/export replay",
+    "Lean4Lean",
+    "GitHub Actions"
+  ],
+  "evidence_sha256": {
+    "cloud-build.txt": "c7d1cf473088afbeb6e558eb71347083f289f82290c1a34ef9bba9acc5e2d0e3",
+    "cloud-statements-and-axioms.txt": "2d49b1e66c9d749e85f0335ee4f1ae47c2a9547765bccb3cb3805d1fb087e04d",
+    "cloud-initial-build.txt": "f3c0decebb473bcf8c73c21a6bea7a4303f1836510bb97fce7d655bd2c0a728c",
+    "cloud-initial-check-failure.txt": "a1b8fe29c0329a045f6e156559539b80ee3301180592807bf21c3eb5369b8778",
+    "cloud-cache-roots.txt": "72061b6976a5180f5d068aec4ce4fdfe861359d6f9c511a3f84ebf9bd4ff434b"
+  }
+}

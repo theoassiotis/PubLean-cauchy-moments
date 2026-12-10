@@ -56,8 +56,47 @@ dependency and import completeness, file inventory and SHA-256 hashes,
 documentation links, placeholder isolation, statement signature consistency,
 shell syntax and public-content review. These checks do not compile Lean.
 
-A fresh clean build of this packaged directory has not been run. Comparator,
-standalone export replay and independent kernel checks were not rerun during
-packaging. The historical verdicts are linked through the source comparison
-above. The newly supplied verification/Check.lean and adapted launchers await
-their first compiled execution in this layout.
+The historical source-binding record describes the earlier packaging checks.
+The fresh compilation results below cover the repaired verification consumer.
+
+## Fresh compilation checks: 10 December 2026
+
+A fresh isolated Linux checkout of commit
+`12a736944034477011fd688b25b9f9a6b1284250` passed `bash scripts/verify.sh`
+(exit 0). Lean 4.35.0, compiler `eb6cafb7290e8bd5f2937522d8d804f58f02bafc`,
+Mathlib `56a005855ea17e0b0958f73ec801ae140b0a1679` and all eight other
+locked public dependencies were retained. All nine dependency source trees
+were checked at their exact revisions and were clean. There are no local or
+companion dependencies. Python was 3.12.14; `LEAN_NUM_THREADS=3`.
+
+The checkout began without a `.lake` directory. Matching public dependency
+artifacts were restored with `lake exe cache get` for the 132 directly imported
+Mathlib modules listed in [cache roots](verification/evidence/cloud-cache-roots.txt),
+covering 3,209 cached modules in total. No owned build artifacts were
+restored. The ordinary `lake build` compiled all 157 production files and
+passed (3,382 jobs). `lake build ComparatorChecks.Solution` passed (3,383 jobs).
+`lake env lean verification/Check.lean` then compiled all 18 exact-type
+consumers and emitted the 1,445 requested axiom closures. The final
+`python3 verification/check.py --axiom-log .lake/release-verification/statements-and-axioms.log`
+passed: 1,427 library exports and 18 solution declarations, with only
+`propext`, `Classical.choice` and `Quot.sound`. No warnings or errors were
+reported in this successful run. Challenge placeholders remain isolated;
+production and accepted solution sources contain none.
+
+The initial upload, `2af442e0fa402da39b5e1a324746f2cd2a32c66d`, passed both
+builds and compiled the 18 main consumers, but the overall script exited 1:
+the library-wide axiom commands could not resolve declarations that Solution
+did not re-export. The repair adds `import CauchyMoments` directly to
+verification/Check.lean and updates its hash ledgers. The subsequent successful
+run used another fresh clone of the repair commit above. All 159 mathematical
+and Comparator Lean files are byte-identical to the initial upload; no
+mathematical definitions, theorem statements, proofs, APIs or dependency pins
+changed. These are compilation and axiom checks. Comparator, Nanoda,
+standalone kernel/export replay and Lean4Lean were not rerun. The historical
+verdicts retain their original scope. No GitHub Actions run was performed.
+
+[Successful build and script output](verification/evidence/cloud-build.txt) ·
+[Compiled axiom reports](verification/evidence/cloud-statements-and-axioms.txt) ·
+[Machine-readable compilation record](verification/evidence/cloud-compilation.json) ·
+[Initial build output](verification/evidence/cloud-initial-build.txt) ·
+[Initial consumer failure](verification/evidence/cloud-initial-check-failure.txt)

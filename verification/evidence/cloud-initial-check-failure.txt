@@ -1,0 +1,145 @@
+'CauchyComparator.theorem1_1_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CauchyComparator.theorem1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CauchyComparator.theorem1_1_entire' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CauchyComparator.matrix_eigenvalue_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CauchyComparator.proposition3_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CauchyComparator.proposition3_2_initial_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CauchyComparator.proposition3_2_initial_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CauchyComparator.corollary3_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CauchyComparator.lemma4_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CauchyComparator.lemma4_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CauchyComparator.corollary4_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CauchyComparator.proposition5_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CauchyComparator.theorem6_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CauchyComparator.theorem6_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CauchyComparator.proposition6_3_46' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CauchyComparator.proposition6_3_47' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CauchyComparator.proposition6_3_scaled_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CauchyComparator.proposition6_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+verification/Check.lean:201:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.pseudoJacobiRealMomentPolynomial_one_relation_of_pos`
+verification/Check.lean:202:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.pseudoJacobiRealKernelMomentIntegral_one_of_gt_three_halves`
+verification/Check.lean:203:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.cauchyEigenvalueMoment_one_of_gt_three_halves`
+verification/Check.lean:204:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.pseudoJacobiWholeLineMomentPolynomial_reflection_of_pos`
+verification/Check.lean:205:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.pseudoJacobiWholeLineMomentPolynomial_eval_reflection_of_pos`
+verification/Check.lean:206:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.pseudoJacobiRealMomentPolynomial_eq_realHahn_of_three_lt`
+verification/Check.lean:207:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.rationalPolynomialOnPositive_scaledMomentPolynomial`
+verification/Check.lean:208:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.rationalOnPositive_scaledHahnCoefficient`
+verification/Check.lean:209:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.rationalPolynomialOnPositive_scaledRealHahnPolynomial`
+verification/Check.lean:210:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.pseudoJacobiRealMomentPolynomial_eq_realHahn_of_pos`
+verification/Check.lean:211:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.pseudoJacobiWholeLineMomentPolynomial_eq_continuousHahn_of_pos`
+verification/Check.lean:212:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.normalized_cauchyEigenvalueMoment_eq_continuousHahn_of_pos`
+verification/Check.lean:213:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.cauchyEigenvalueMoment_eq_continuousHahn_of_pos`
+verification/Check.lean:214:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.cauchyEigenvalueMoment_eq_continuousHahn_all_s`
+verification/Check.lean:215:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.differenceOperator_pseudoJacobiRealMomentPolynomial_eq_zero_of_pos`
+verification/Check.lean:216:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.natDegree_pseudoJacobiRealMomentPolynomial_of_pos`
+verification/Check.lean:217:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.natDegree_pseudoJacobiWholeLineMomentPolynomial_of_pos`
+verification/Check.lean:218:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.pseudoJacobiRealMomentPolynomial_reflection_of_pos`
+verification/Check.lean:219:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.cauchyEigenvalueMoment_eq_printedEq37_off_poles`
+verification/Check.lean:220:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.exists_polynomial_normalized_cauchyEigenvalueMoment_exact_degree`
+verification/Check.lean:221:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.exists_realBesselJ_bound`
+'CauchyMoments.regularized0F1_coeff_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CauchyMoments.hasDerivAt_regularized0F1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CauchyMoments.hasDerivAt_besselJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+verification/Check.lean:225:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.integral_gaussianBesselMonomial`
+verification/Check.lean:226:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.gaussianBessel_integrated_coefficient`
+verification/Check.lean:227:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.integrableOn_gaussianBesselSeriesTerm`
+verification/Check.lean:228:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.integral_gaussianBesselSeriesTerm`
+verification/Check.lean:229:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.integral_norm_gaussianBesselSeriesTerm`
+verification/Check.lean:230:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.summable_integral_norm_gaussianBesselSeriesTerm`
+verification/Check.lean:231:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.integrableOn_gaussianBessel`
+verification/Check.lean:232:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.integral_gaussianBessel`
+verification/Check.lean:233:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.realBesselJ_eq_series`
+verification/Check.lean:234:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.gaussianBesselSeriesTerm`
+verification/Check.lean:235:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.gaussianBessel_integrand_eq_tsum`
+verification/Check.lean:236:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.adjacentBesselEnergy`
+verification/Check.lean:237:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.hasDerivAt_adjacentBesselEnergy`
+verification/Check.lean:238:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.adjacentBesselEnergy_lower`
+verification/Check.lean:239:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.adjacentBesselWeightedEnergy`
+verification/Check.lean:240:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.hasDerivAt_adjacentBesselWeightedEnergy`
+verification/Check.lean:241:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.adjacentBesselWeightedEnergy_antitoneOn`
+verification/Check.lean:242:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.exists_realBesselJ_sq_bound_infty`
+'CauchyMoments.besselLimitP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CauchyMoments.besselLimitQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CauchyMoments.limitingCauchyBesselDensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CauchyMoments.besselDensityWronskian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CauchyMoments.limitingCauchyBesselDensity_eq_wronskian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CauchyMoments.limitingBesselMoment_inversion_integrand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CauchyMoments.integral_limitingBesselMoment_inversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CauchyMoments.integrableOn_limitingBesselMoment_inversion_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+verification/Check.lean:251:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.exists_realBesselJ_bound_infty`
+verification/Check.lean:252:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.integrableOn_besselMellin`
+verification/Check.lean:253:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.integral_besselMellinGaussian_kernel_left`
+verification/Check.lean:254:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.besselMellinGaussian_outer_integrand`
+verification/Check.lean:255:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.integral_besselMellinGaussian_outer`
+verification/Check.lean:256:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.integral_besselMellin`
+verification/Check.lean:257:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.integral_besselMellin_one`
+verification/Check.lean:258:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.besselMellinGaussianKernel`
+verification/Check.lean:259:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.besselMellinGaussian_power`
+verification/Check.lean:260:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.integral_besselMellinGaussian_kernel_right`
+verification/Check.lean:261:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.integral_norm_besselMellinGaussian_kernel_right`
+verification/Check.lean:262:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.integrable_besselMellinGaussianKernel`
+verification/Check.lean:263:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.mellin_dilation_power`
+verification/Check.lean:264:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.integral_mellin_dilation`
+verification/Check.lean:265:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.integrableOn_scaled_besselMellin`
+verification/Check.lean:266:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.integral_norm_scaled_besselMellin`
+'CauchyMoments.limitingBesselMomentValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CauchyMoments.printedBesselDensityCoefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CauchyMoments.printed_proposition64_gamma_combination_at_one_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CauchyMoments.printed_proposition64_rhs_at_one_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CauchyMoments.printedBesselDensityCoefficient_eq_quarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CauchyMoments.limitingBesselMomentValue_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CauchyMoments.correctedBesselDensityCoefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CauchyMoments.correctedBesselDensityCoefficient_eq_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CauchyMoments.printed_proposition64_gamma_simplification_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+verification/Check.lean:276:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.besselDensityWronskian_eq_three_products`
+verification/Check.lean:277:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.weighted_besselDensityWronskian_eq_three_products`
+verification/Check.lean:278:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.integrableOn_besselDensityWronskianMoment`
+verification/Check.lean:279:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.integrableOn_limitingCauchyBesselDensity_moment`
+verification/Check.lean:280:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.integral_limitingBesselMoment_eq_three_products`
+verification/Check.lean:281:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.integral_limitingBesselMoment_eq_square`
+verification/Check.lean:282:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.integral_limitingBesselMoment_eq_shifted_square`
+verification/Check.lean:283:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.tendsto_weighted_besselProduct_zero`
+verification/Check.lean:284:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.tendsto_weighted_besselProduct_atTop`
+verification/Check.lean:285:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.continuousOn_realBesselJ`
+verification/Check.lean:286:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.integrableOn_besselProduct`
+verification/Check.lean:287:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.integral_besselProduct_square_difference`
+verification/Check.lean:288:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.integral_besselProduct_weighted_energy`
+verification/Check.lean:289:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.integral_besselProduct_adjacent_eq_square`
+verification/Check.lean:290:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.integral_besselProduct_adjacent_eq_shifted_square`
+verification/Check.lean:291:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.integral_besselProduct_gap_two`
+verification/Check.lean:292:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.regularized0F1_eq_tsum`
+verification/Check.lean:293:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.summable_regularized0F1`
+verification/Check.lean:294:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.regularized0F1_coeff_contiguous`
+verification/Check.lean:295:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.regularized0F1_contiguous`
+verification/Check.lean:296:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.besselJ_recurrence`
+verification/Check.lean:297:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.realBesselJ_recurrence`
+verification/Check.lean:298:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.hasDerivAt_realBesselJ_succ`
+verification/Check.lean:299:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.integrableOn_besselSonine`
+verification/Check.lean:300:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.realBesselJ_sq_eq_sonine_integral`
+verification/Check.lean:301:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.besselSonineMellinKernel`
+verification/Check.lean:302:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.sonineMellin_scale_power`
+verification/Check.lean:303:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.integrableOn_besselSonineMellin_fiber`
+verification/Check.lean:304:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.integral_norm_besselSonineMellin_fiber`
+verification/Check.lean:305:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.integrable_besselSonineMellinKernel`
+verification/Check.lean:306:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.sonineBesselSeriesTerm`
+verification/Check.lean:307:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.sonineBessel_series_monomial`
+verification/Check.lean:308:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.sonineBessel_integrand_eq_tsum`
+verification/Check.lean:309:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.integrableOn_sonineBesselSeriesTerm`
+verification/Check.lean:310:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.integral_sonineBesselSeriesTerm`
+verification/Check.lean:311:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.scaled_integral_sonineBesselSeriesTerm`
+verification/Check.lean:312:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.summable_integral_norm_sonineBesselSeriesTerm`
+verification/Check.lean:313:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.real_choose_eq_gamma`
+verification/Check.lean:314:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.besselSquare_coefficient_convolution`
+verification/Check.lean:315:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.besselSquare_coefficient_duplication`
+verification/Check.lean:316:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.summable_real_regularized0F1`
+verification/Check.lean:317:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.summable_norm_real_regularized0F1`
+verification/Check.lean:318:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.realBesselJ_sq_eq_convolution_series`
+verification/Check.lean:319:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.realBesselJ_sq_eq_sonine_series`
+verification/Check.lean:320:14: error(lean.unknownIdentifier): Unknown constant `CauchyMoments.integral_besselSquare_shift`
+verification/Check.lean:321:14: error: maximum number of errors (100; from option `maxErrors`) reached, exiting
