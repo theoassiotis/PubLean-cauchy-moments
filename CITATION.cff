@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "For the mathematics, cite the paper in preferred-citation."
+title: "Cauchy matrix moments and continuous-Hahn polynomials — Lean formalisation"
+type: software
+version: "0.1.0"
+license: Apache-2.0
+preferred-citation:
+  type: article
+  title: "Moments of Generalized Cauchy Random Matrices and continuous-Hahn Polynomials"
+  authors:
+    - family-names: Assiotis
+      given-names: Theodoros
+    - family-names: Bedert
+      given-names: Benjamin
+    - family-names: Gunes
+      given-names: Mustafa Alper
+    - family-names: Soor
+      given-names: Arun
+  year: 2021
+  url: "https://arxiv.org/abs/2009.04752v2"

@@ -1,0 +1,30 @@
+{
+  "challenge_module": "ComparatorChecks.Challenge",
+  "solution_module": "ComparatorChecks.Solution",
+  "theorem_names": [
+    "CauchyComparator.theorem1_1_integrable",
+    "CauchyComparator.theorem1_1",
+    "CauchyComparator.theorem1_1_entire",
+    "CauchyComparator.matrix_eigenvalue_moment",
+    "CauchyComparator.proposition3_2",
+    "CauchyComparator.proposition3_2_initial_zero",
+    "CauchyComparator.proposition3_2_initial_one",
+    "CauchyComparator.corollary3_5",
+    "CauchyComparator.lemma4_1",
+    "CauchyComparator.lemma4_2",
+    "CauchyComparator.corollary4_4",
+    "CauchyComparator.proposition5_1",
+    "CauchyComparator.theorem6_1",
+    "CauchyComparator.theorem6_2",
+    "CauchyComparator.proposition6_3_46",
+    "CauchyComparator.proposition6_3_47",
+    "CauchyComparator.proposition6_3_scaled_integral",
+    "CauchyComparator.proposition6_4"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

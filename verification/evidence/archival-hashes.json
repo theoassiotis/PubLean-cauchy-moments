@@ -1,0 +1,42 @@
+{
+  "comparator-verdict.txt": {
+    "sha256": "41ca2ffc226c69ed82313fcbf4c2056f2da6e1810c00858165437dbaab9536fc",
+    "archival_sha256": "41ca2ffc226c69ed82313fcbf4c2056f2da6e1810c00858165437dbaab9536fc",
+    "handling": "verbatim copy"
+  },
+  "axioms.txt": {
+    "sha256": "745548514cb1f439a5c43bb6d3563cf7b6e5113c3786f906faaf1e063a42fb04",
+    "archival_sha256": "745548514cb1f439a5c43bb6d3563cf7b6e5113c3786f906faaf1e063a42fb04",
+    "handling": "verbatim copy"
+  },
+  "production-build.txt": {
+    "sha256": "ced02dcc6007b6022e5afb7fd9aacec0d6161c6b8c00685e7628e3c7d5716120",
+    "archival_sha256": "ced02dcc6007b6022e5afb7fd9aacec0d6161c6b8c00685e7628e3c7d5716120",
+    "handling": "verbatim copy"
+  },
+  "comparator-status.txt": {
+    "sha256": "12a2400b44bbc0820cc81b1b00c497a2320a107e2cef20f7e2678077ef8541e2",
+    "archival_sha256": "12a2400b44bbc0820cc81b1b00c497a2320a107e2cef20f7e2678077ef8541e2",
+    "handling": "verbatim copy"
+  },
+  "container-versions.txt": {
+    "sha256": "e3c341bc49d0632755168133b1f4439bd9e2ac6f5a4bfc9e1783344a99a88b39",
+    "archival_sha256": "e3c341bc49d0632755168133b1f4439bd9e2ac6f5a4bfc9e1783344a99a88b39",
+    "handling": "verbatim copy"
+  },
+  "project-kernel-replay.txt": {
+    "sha256": "579694997b9d5d7406238afbcb5b739c570e036a1e4d477995f0640ae89876c7",
+    "archival_sha256": "579694997b9d5d7406238afbcb5b739c570e036a1e4d477995f0640ae89876c7",
+    "handling": "verbatim copy"
+  },
+  "library-axioms.txt": {
+    "sha256": "7692eab14532f6f9a61a451d2717fd5bb49cde51d41df7e9540a8b94bfc8b0b1",
+    "archival_sha256": "7692eab14532f6f9a61a451d2717fd5bb49cde51d41df7e9540a8b94bfc8b0b1",
+    "handling": "verbatim copy"
+  },
+  "library-audit-summary.txt": {
+    "sha256": "2ac909645ed05a1e2971c27255deec67d581183e0d7659ecc95ecd85f10e6512",
+    "archival_sha256": "2ac909645ed05a1e2971c27255deec67d581183e0d7659ecc95ecd85f10e6512",
+    "handling": "verbatim copy"
+  }
+}

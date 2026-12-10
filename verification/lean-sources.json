@@ -1,0 +1,642 @@
+{
+  "CauchyMoments/AllParameterConsequences.lean": {
+    "sha256": "b2f5f3166c71f638c1b00405adc8b26b59a07243eada009f64a9f6fd02863ab3",
+    "executable_token_sha256": "5cace238ce8999d600c8c3813aee06fb6233872b85b354ea973ceca32b9616da"
+  },
+  "CauchyMoments/AllParameterHahn.lean": {
+    "sha256": "bb128e42c3a741d9ade3f8c094cfac4cb1c5a2799cda84217e2cc31de9fb74be",
+    "executable_token_sha256": "a8aeca56dc2fa9283feaee58dfb67d4ade0e41a7d042776d101ae7b9b31f2752"
+  },
+  "CauchyMoments/BesselBounded.lean": {
+    "sha256": "86026d5953547dd92432c973a9983bae1208e75f1a236b64a59049a72335327a",
+    "executable_token_sha256": "f2822329e228207000b0ac1703e5ed40f7b5ced08350cd9288bb3d21d03c4739"
+  },
+  "CauchyMoments/BesselDerivatives.lean": {
+    "sha256": "61deb110f0dc781ef8df20dfa50a160384a2686aeb49b72c4cfd2aba6ba9b809",
+    "executable_token_sha256": "bdb775a3b31b3d4f11b92e2bb2d13c1dd57c280e040d4a4c6fd07cb8e5af8756"
+  },
+  "CauchyMoments/BesselGaussianCoefficients.lean": {
+    "sha256": "05a09eb155ed39f10c55871deebc1907a19b4e4487211637baf77e48ec1fa4fe",
+    "executable_token_sha256": "b87947bff9f691abe3a9bc3a436a13e86863d5f6aa41e5bebf9c3bb0a172fa8c"
+  },
+  "CauchyMoments/BesselGaussianIntegral.lean": {
+    "sha256": "2a7ab93ca57aa9474d9e59f7a5b175cbaf16ff6a27ffadd63de835de7acbcdfd",
+    "executable_token_sha256": "b962794c351329316179d0f1fcb212ae1df94ca1dd4aaa5bab62cbaed2ec76c3"
+  },
+  "CauchyMoments/BesselGaussianSeries.lean": {
+    "sha256": "92257d262054ad48b77b33111a123a2987b28c3696371e04668755bc6cfadb21",
+    "executable_token_sha256": "385c6c850d0557da7a9e7bd01603a615e2831e4bbdcff9a4b61756eb512fe1b8"
+  },
+  "CauchyMoments/BesselInfinityBound.lean": {
+    "sha256": "e23f7ef76e068bb27afe6e7c367330acde539a295e082b25d89f6fca8e7d011e",
+    "executable_token_sha256": "d89007e701b0045313671aa12067a072e344554197073b5122d551a3cf3625e8"
+  },
+  "CauchyMoments/BesselLimitDensity.lean": {
+    "sha256": "2005232cd6e3fbf6bbe867a26fa7b6c52496e0b1754b636cfb877e7cff136da0",
+    "executable_token_sha256": "c5bdaa8c0a964a63dff8af2659b956acd1fa80ad6ff2229d919e9d4187539ddb"
+  },
+  "CauchyMoments/BesselMellinIntegrability.lean": {
+    "sha256": "87faca2c9c755bfc1331a2dff3bdb428c52bc526e0dd9442d73a34c0e750f0dd",
+    "executable_token_sha256": "162d7469b25af69a5843395692e02314f4c9a5c75a4cbad7d6917dd615b9ae4d"
+  },
+  "CauchyMoments/BesselMellinIntegral.lean": {
+    "sha256": "42c3e8ca0ee382bf1f3bc1e4cb96f496d3fec3cc3c26acb5818fd8c6abdae545",
+    "executable_token_sha256": "3b9661b63de67066094b1cb2e66f1814962d5db95d37dfb34f21dffb7309352d"
+  },
+  "CauchyMoments/BesselMellinKernel.lean": {
+    "sha256": "fd3f22cc73ff9537028dd358f2667f0f52aa20cce95ac8a86dc195db0cfcc181",
+    "executable_token_sha256": "577183cc0e4521d733a577c8e8026ab081ebb3d19fc4404156fb53663c8555bf"
+  },
+  "CauchyMoments/BesselMellinScaling.lean": {
+    "sha256": "9c583b45add1f9b7aabac13099f71bd2d402052195c5414bd8a7517a77883421",
+    "executable_token_sha256": "44903d50033fe64209985319dcb6d74c8f50a314c2d1dc70da0a438179a17ede"
+  },
+  "CauchyMoments/BesselMomentConstants.lean": {
+    "sha256": "30179c3fe3e1ed9e4d1797b449b15671f4030c8c86e7f3fa4422f10f3c16ca34",
+    "executable_token_sha256": "a472c4fa6d00135eee6348c0721404c283e4234952e3a1c0d81e990d9aacb709"
+  },
+  "CauchyMoments/BesselMomentConvergence.lean": {
+    "sha256": "6db67c55d92d76e1f923a55231db7e52e2b0e5b02d89bf89fe40e085d7eb89fb",
+    "executable_token_sha256": "98d011a7bd4a73d8267b4cb1d0774224ba06e75b7a99eb20b54e8fe08e209265"
+  },
+  "CauchyMoments/BesselMomentSquareReduction.lean": {
+    "sha256": "e961066e815c6516841e82f8e72c3af8169fb06ba22ecbd2c78dd972bce51b78",
+    "executable_token_sha256": "127ff18e61b3a294bace42aa8daa11a673acf16da5bd78b4689c96af2d201a7b"
+  },
+  "CauchyMoments/BesselProductBoundary.lean": {
+    "sha256": "1c886e53e255984db63732dd692a7c0cb650d0bcc9fd53b7781e7e015e4391f5",
+    "executable_token_sha256": "0f613aaba5d1d8d4a3cea0d37349b144f33ae68d6d8131f1b533857d877f3ad2"
+  },
+  "CauchyMoments/BesselProductIntegrability.lean": {
+    "sha256": "1febfd91713d8a9f4ce99ed7ddcbdd44834c7a0a9e126c9c08906b820dbc303a",
+    "executable_token_sha256": "ed5ed1ec714835568c0d7b5c80cb48c834e42c8010c757b4200e4bc61beeacdf"
+  },
+  "CauchyMoments/BesselProductRelations.lean": {
+    "sha256": "85463b87e39f5db65d72b49b0c89fdb3db97371aa8d3cfa50c2bb66f6f235906",
+    "executable_token_sha256": "9a3d361f6764de0418b220d86e0ceceec4512bd31a446c47157116d828fe1df3"
+  },
+  "CauchyMoments/BesselRecurrence.lean": {
+    "sha256": "538641e95f7d00acc03d8579a34af5f6b9af1e7d64e660433c0c55088f5c678f",
+    "executable_token_sha256": "124bc77d5b4927708f9ef4eb784231a072a77a261da9effeb7d8d8acc476e7a5"
+  },
+  "CauchyMoments/BesselSonineIntegral.lean": {
+    "sha256": "4b52a54ab0ba5799afebff3038823e26306483e5d35d4b1c6cea8ffd97eb49b7",
+    "executable_token_sha256": "9799539296cc5ca3f2f519fd139fcdba208192298ac0b7875d52c4697979eba5"
+  },
+  "CauchyMoments/BesselSonineMellinKernel.lean": {
+    "sha256": "834f114bd957f07dc03e99b057efd88d9f68be521870c839b72c5c80761f1eba",
+    "executable_token_sha256": "5bb723cd3e9a43efd8574ba04695ca5f231d838798c9102c1465a72d04d78a01"
+  },
+  "CauchyMoments/BesselSonineSeries.lean": {
+    "sha256": "50c0ec539742e10da4fa1d39ee19449e08f40d48090760fc1c83185306ad91cd",
+    "executable_token_sha256": "e1f17d2842a3ada4221286dd87bd8b8b6971ef85e4393cea3ecd4662fc4b2948"
+  },
+  "CauchyMoments/BesselSonineTerms.lean": {
+    "sha256": "e414464f9e91bae2887e14989aad572436e3321846f314a1f305d090ec7c64d3",
+    "executable_token_sha256": "12b635ac32dbb82c601bd2f94d7605dd4088fa23f5522ff866c8b58217e4f727"
+  },
+  "CauchyMoments/BesselSquareCoefficients.lean": {
+    "sha256": "81f812f58a098a7b069f03927f3b074f243bcb94bc3887cd2f5050ab6c061023",
+    "executable_token_sha256": "a7fa073592fcd35a9e3c155c4585ada432e132ae8ebdc26970cd7fd2a40c02bb"
+  },
+  "CauchyMoments/BesselSquareSeries.lean": {
+    "sha256": "fcd236855210593effa3b9df84549de0ef63292973e06cf8ed56d3caf7826373",
+    "executable_token_sha256": "33d60ed0208aa86996b92aa0c54a7e1f346ff55ea1366be0848c1b2c7b29a961"
+  },
+  "CauchyMoments/BesselSquareShift.lean": {
+    "sha256": "54d3fa052564bc612708933250853acfa2196762284874dcddb608d8ab5f1c2c",
+    "executable_token_sha256": "6a5a4542abc7370592e18b4d921b28fafc2d843a61a0e48b94ae2213095fd75c"
+  },
+  "CauchyMoments/BesselSquareWeber.lean": {
+    "sha256": "36a7a339d5286406a1a73c6b0c0bb8dd8dff989225a47d6428835495ef299366",
+    "executable_token_sha256": "1d0d91cd9b4f33bab26c91e5c41ff2d5aea73aa1383ae60eaf1c7c349aad2969"
+  },
+  "CauchyMoments/BesselWeightedEnergy.lean": {
+    "sha256": "a051096cbad3a0dc336797da9ba4be10f0ad7bf197a5c9045ded15f20169bfdf",
+    "executable_token_sha256": "79c9106de8edd693bf48c3909b9c2994a1c4022d8c2f6f4f4350414cdc870862"
+  },
+  "CauchyMoments/BesselZeroBound.lean": {
+    "sha256": "840eda5c3b531b662917c4ee40cbbe49730e804ff706411fd8035c162bbdf100",
+    "executable_token_sha256": "538454d694b36a9280a122f7eb26ff14e290a7a43f1e84c15a658fbc2ff72056"
+  },
+  "CauchyMoments/BetaPrime.lean": {
+    "sha256": "c8bd5a3afef639f6e4de1da0e3cd425bc1266283cc43023e049cff97a29ad1b0",
+    "executable_token_sha256": "cbaeb3d9ab1a52ce33ad109df0b535f3f6e7c95c9bd96681b8a1e72b96d51c44"
+  },
+  "CauchyMoments/CauchyAbsoluteMomentIntegrability.lean": {
+    "sha256": "5ba67ff0d341fbf309f6ff3dc75896f1ca8d693f2a76001cdb12a6e36a42ac41",
+    "executable_token_sha256": "84f66fa54546b149bdc57ee8337c245357c1951650317b1a803026833fe4c8e5"
+  },
+  "CauchyMoments/CauchyBesselProfileWronskian.lean": {
+    "sha256": "df3c9b142de16a0be4da89a11bc21e4b952a93419e4450a2f6c2959d5e0fb060",
+    "executable_token_sha256": "d34055820f54088d8ba7d2fd0955d693e9091bfb4943fd1b740faf9bbca7b305"
+  },
+  "CauchyMoments/CauchyDensityBound.lean": {
+    "sha256": "c9c322c316c2630b5199073490bf44ab2d989b97dea8afc05c78bd9a8753e4a7",
+    "executable_token_sha256": "3c9cf242c2653ce4861a32aa992bccd68088b56760e1155ae2393798c33286e6"
+  },
+  "CauchyMoments/CauchyDensityDerivatives.lean": {
+    "sha256": "63057d44d056b611ee1896dedebc21ed1d97524f72a98fef69024bb40178db38",
+    "executable_token_sha256": "fbeeeb42102167f61721a7f8e9f0410ef52edded23a881fcfb6453a54c8ca647"
+  },
+  "CauchyMoments/CauchyDensityScaleConstant.lean": {
+    "sha256": "d595664ee7a8c71f930ecce50b75087283e6e89a88802c9394aad857886e7279",
+    "executable_token_sha256": "4a4c7251f5a1cc2157929f3995cfebe923f24c747310cdbd8654ab4dd8ce47cf"
+  },
+  "CauchyMoments/CauchyDensityTailBound.lean": {
+    "sha256": "123768b4b505a6c460132cbdefa9ca9aece93ac6540287ee515dc23dc3327502",
+    "executable_token_sha256": "a7b7511afa95e863ae0ab56d28aa475cbdb8a6bf7691bf4b29a91cb7f878b144"
+  },
+  "CauchyMoments/CauchyEigenvalueEnsemble.lean": {
+    "sha256": "18a5df44be0f18354df907deceb8f7c190ccd5b586c16ecdf72c6ba7e8f044a6",
+    "executable_token_sha256": "e96379a861484db4ccc416e845996fd24a3807ad6a9736bff6e21fc5a77a6016"
+  },
+  "CauchyMoments/CauchyEigenvalueMoment.lean": {
+    "sha256": "199bd4170b53eaba072cb732b369704fc05da30952b25f9fa1980a883eb93059",
+    "executable_token_sha256": "5ab44ff03553cfa844dc2103420b40f93421e49bdfa90fdfc2677e3e7d8adb2b"
+  },
+  "CauchyMoments/CauchyEnsembleNormalization.lean": {
+    "sha256": "a556b81a1d4d25da847d5b99684247091ba64dbb14bf7263ba364bf7b711e0f7",
+    "executable_token_sha256": "29d9fb17de94405ff26947cf0b2d8eec2828b16d4c9f86840ecfcc088500dc25"
+  },
+  "CauchyMoments/CauchyPolynomialIntegral.lean": {
+    "sha256": "4472d97f69c0d08462ad45f19ff071ab1391f7971049e4d78fc797a3ac71540a",
+    "executable_token_sha256": "148fbcedc03c81ed1844998eda79f21f447e78f211238aaa40b7fcb4f833c7ed"
+  },
+  "CauchyMoments/CauchyScaledMomentLimit.lean": {
+    "sha256": "231504600f349755894734cf2cd952667acfa03974f520a64c016abcf11feea6",
+    "executable_token_sha256": "fd8c590a8c0aeee2786f2f85e6e2c752817c0cbeaa0f6a385fd259cd81c90ee9"
+  },
+  "CauchyMoments/CauchyScaledMomentNegligible.lean": {
+    "sha256": "691259b5c2689d17bb42a75a0a2170ad5e282ae8735e93836310b167dd1da3f2",
+    "executable_token_sha256": "917e927bdebf3da6997ad4c19b434265fb49cf1e3325cf324c9586fd45b0db46"
+  },
+  "CauchyMoments/CauchyScalingWeight.lean": {
+    "sha256": "0c4b0c58abb4d6027d364c2f72535fab3ecad6b0c4162d6a8e70e6a11b34ebc3",
+    "executable_token_sha256": "325da7eabc1c4d978088a6c99aa3dfe09c49dc291db96bff8a0726842a0f5867"
+  },
+  "CauchyMoments/CauchyTopNormRatio.lean": {
+    "sha256": "89369672a22db1d231322ff1989b9ac3f69784636734dfa180874e39c6944a6a",
+    "executable_token_sha256": "e0c1a24f60f8f700725e70db0287f5752bd88e861d5bbe53d66095c6ab25a571"
+  },
+  "CauchyMoments/CayleyAngles.lean": {
+    "sha256": "92d6eda7ff38ecb56a16174496fdfd93c61e9c3d4c9f6ca843725b7a4c2a0782",
+    "executable_token_sha256": "2544e9e4fd27906057a4d4816a15bde5209b990ad27002255a1f2453aec97ebd"
+  },
+  "CauchyMoments/CayleyConjugation.lean": {
+    "sha256": "1be8db1e0cfafb90a8e6496d548cb5a030508a70169ecb2930cc60b037a49798",
+    "executable_token_sha256": "750bdb386c9a5833c4db2e2a28b36c56770a0dffc64b17aaa3006358af7a612f"
+  },
+  "CauchyMoments/CayleyHaar.lean": {
+    "sha256": "fecd8939824613e08d6ec5a64ffd5e7a07eff16f265f370955821dcb7908f867",
+    "executable_token_sha256": "e6a84a5733d9df4293df1adce69a6a97946a8ddb4acd89eb9b67c897394a4bad"
+  },
+  "CauchyMoments/CayleyHaarInvariance.lean": {
+    "sha256": "8ad1ccc8cf060fca3c6b8905d656df73495b6b4618a4e1bc2cf7f214b46fac0c",
+    "executable_token_sha256": "f36e0625c0c6589c132cf39ffa0b79703227d6ab1337ba390a72c4c4be633e2e"
+  },
+  "CauchyMoments/CayleyMatrix.lean": {
+    "sha256": "f18b1d27b37846a5e22ee9836f1b614354e19b4ff81e4fa1378f9fe6e7225626",
+    "executable_token_sha256": "f726960674cc9aeccae9da52ebafa6610ee8344168c883f1d2be88e447d647dc"
+  },
+  "CauchyMoments/CayleyPhase.lean": {
+    "sha256": "5ffdd677e9bd40baebcdf4c1a454c42dca026de797f4a230fc81648370fcb105",
+    "executable_token_sha256": "be4047f088880eee17e41ddb716331d6979c5772b8f6cbb4b0c419808a90efe5"
+  },
+  "CauchyMoments/CayleyPhaseInvariance.lean": {
+    "sha256": "23bd159ab064adc0ce1cf2c020ab17a73c093950a121e1ae5b0f5726f0258577",
+    "executable_token_sha256": "53ca2734f44c95d9b241902654348a5d6005947ad6d3b6b8c28e68055e5560c9"
+  },
+  "CauchyMoments/CayleyPhaseJacobian.lean": {
+    "sha256": "63ee681f64252fbd64afa33ffb8582baffc66488f8362aff87f37dc124a0816c",
+    "executable_token_sha256": "e8f0a2592a6b55d745abed501d9a4058d6dfa65e961493197dd5282e0d08db0b"
+  },
+  "CauchyMoments/CayleyPhaseMeasurability.lean": {
+    "sha256": "fd986fd36be420b60fd45f8b049049527410f9259cebf5080c8dded776cbf514",
+    "executable_token_sha256": "f4226b4ff6fac706f792bc0f38c6474eb1d2750f915678ee6a484554681e81ee"
+  },
+  "CauchyMoments/CayleyScalar.lean": {
+    "sha256": "75b7cfdece8c732159fa316179eacfb820d897acdf5268155d039edffc61f366",
+    "executable_token_sha256": "7b4a7e120d038ce9455e757220a42ba1cb794e58f0defe24f2f430a93cd2f863"
+  },
+  "CauchyMoments/CayleyTopology.lean": {
+    "sha256": "bcbaa871616a2b14d3193bf27726bbbc5dc709ff49bf955546553581d6730aa8",
+    "executable_token_sha256": "0f82684030027525a33975b32882b88f003f975bbaafbc841c96b0358e9ac2ef"
+  },
+  "CauchyMoments/CayleyWeight.lean": {
+    "sha256": "d49fc9e96ed7e146160d54cbd937b73f7065a5ed284e467dfec5f837ff458cea",
+    "executable_token_sha256": "76a8c0f3d31f59863e9a15d71ac122d2fe8014c00f27e1098e17d73d764a9cd2"
+  },
+  "CauchyMoments/CircularCauchyMoment.lean": {
+    "sha256": "21350cf7ec81fa32888530f4bb2c3641cd4bb0f8f380db684973b980e6ec3cc5",
+    "executable_token_sha256": "c038fbc956234e01862f4a85d2052e2a892c28415f3ae0e936a824f9c655f8eb"
+  },
+  "CauchyMoments/CircularEigenangles.lean": {
+    "sha256": "80d554170e9ec28ea03faff6702e32c07309d9ef96dd5242d2b8d5c31713cb03",
+    "executable_token_sha256": "90b29449150081d66287a73cfbbcbb4201c693cbcb221c510570255a1108513f"
+  },
+  "CauchyMoments/CircularJacobiChart.lean": {
+    "sha256": "a1656e2b36f83cebf660a06e8bf35f1269a99ee6a95dc5683fd34aff59ae5b23",
+    "executable_token_sha256": "62e006459b3f1be357b7b94ba10ee5036f615b32884f6d09ae3818568acc6b8b"
+  },
+  "CauchyMoments/CircularJacobiMeasure.lean": {
+    "sha256": "e14e9e406d3a971c06a6f181f3c4dc24d4da9c74d57db1408543d3ad7f65f905",
+    "executable_token_sha256": "c1342324000c98759d6a88f351433a407f7a2e79d8607b3157a39ffb6576f2b2"
+  },
+  "CauchyMoments/CircularJacobiTransport.lean": {
+    "sha256": "a0a314357ee510d827344a7a389551ced97c205501a05253832ded18f1717095",
+    "executable_token_sha256": "40797f74aa4649c7a79d19f848fa598ea4db4892e61fe66d346ed8a627b0abbb"
+  },
+  "CauchyMoments/CircularNormalizer.lean": {
+    "sha256": "4f2b67b18e054d14568f583a41754e0308ef66e080720bf1e463d48802b926c0",
+    "executable_token_sha256": "4ac027183702812f95af72ab686bf5ce05b18b887d2d8a838b270e12d4778d90"
+  },
+  "CauchyMoments/ComplexBorderIntegration.lean": {
+    "sha256": "8316f2fc74b7f81bd76c0e40224e9937edd09a65368124e05724f50b796dac82",
+    "executable_token_sha256": "33dff9cb30ef7b000e1d755639ea191a27ec4521aa144c4b0981e434e39e5db5"
+  },
+  "CauchyMoments/ComplexScalarIntegration.lean": {
+    "sha256": "d08ec387791e7a4a26189a5f64e8570fd37417e30b925dc6238d08ebcc929501",
+    "executable_token_sha256": "860b35274122efda3011dfcc44f1ad99cead1ebfc2d6d283382e940158a024bb"
+  },
+  "CauchyMoments/Corollary44.lean": {
+    "sha256": "c7c59ec288f17c3e9d488564b0c34f32d5b6d36e12087003866381059cf52352",
+    "executable_token_sha256": "d56201ca690529fd7259117a6ecf31d722a2f257be0cbeac53676d73c4e4d96a"
+  },
+  "CauchyMoments/DifferenceOperator.lean": {
+    "sha256": "789449928e40c53c2c85d6a01211948068607911caa54397145483dcf3a0a32e",
+    "executable_token_sha256": "0955ac69386a123deb3614d0c6f3904113e7b79a681855ea2ecb3a8593c2bf2e"
+  },
+  "CauchyMoments/EigenvalueMomentReal.lean": {
+    "sha256": "2d0149427becd050494aa4bf5c538f7595d3bb1dd63fb5739998e801b0daa06d",
+    "executable_token_sha256": "c0091512c6f9edaed81d943bc9ad7f2d41c9ae3009ac65d0af1220e65b207e8d"
+  },
+  "CauchyMoments/GammaPrefactor.lean": {
+    "sha256": "652a2e3622981a7a11d6a75510190c5b29c34491efc7e49d4475683109d0db5f",
+    "executable_token_sha256": "1f4ab8ca6114dd0bea98f3c2cb15ae86505c93596c1978a6e0a1653cd3819ac5"
+  },
+  "CauchyMoments/GammaRatioLimit.lean": {
+    "sha256": "4fd80340bbe21956c46ee5cb325700c41fabf4892a9e0857355ed40ec81cb04b",
+    "executable_token_sha256": "fb8c1397777ef0b8780e9190109240adfaceec16e338123d0c6fbfbf50ff223d"
+  },
+  "CauchyMoments/GeneralizedCauchyDensity.lean": {
+    "sha256": "8c4d23f9b4e24be483ce77f47a5c9e070e351cb9c90f4056389a5e928c415278",
+    "executable_token_sha256": "e068c5a9e3815afbbc9dc437da862791a48bc783be884d76735d99959f4d1d26"
+  },
+  "CauchyMoments/GeneralizedCauchyEnsemble.lean": {
+    "sha256": "e638b1e90623468971d134ce532df789680ae5b6c342a87d250fae41f4c494a7",
+    "executable_token_sha256": "6009c1f89106d5ce9209163113f2e0fbd3aa10a232f4defdbb87cf64d4ae1088"
+  },
+  "CauchyMoments/GeneralizedCauchyKernelODE.lean": {
+    "sha256": "a2256ce69be24f9928a567e11d0ac0d9640163c88f9354402d2d3e803b440ef8",
+    "executable_token_sha256": "b0fa4b57b95a834a98dce9ee31aae3c2cb74caef62f698d71031e604489108dd"
+  },
+  "CauchyMoments/GeneralizedCauchyRational.lean": {
+    "sha256": "bc99e689d582392c03ecc0e9147b855e0f3461b1796b43ae5cb56ab6f9d2b637",
+    "executable_token_sha256": "026bc5a24ceacd38201c9cb377ec66d7f3fe14c5a5d75de1f89a19640ca5e4e4"
+  },
+  "CauchyMoments/HahnComplex.lean": {
+    "sha256": "491eee71e118e0ffd1e1acd0cfa034f44672b2d9e27495e16c5661fa45fd5ee5",
+    "executable_token_sha256": "c166bd85e847a1965165b0fd0086573420c5075aacfe82afd4c2b0fd9d02ee3e"
+  },
+  "CauchyMoments/HahnDefinitions.lean": {
+    "sha256": "217d5cf64ff3e1e8d333aa92fdd582911533d81396fe2be688d80405245107af",
+    "executable_token_sha256": "4fb3aa2da4579eefdd97c33e4854ae4a9c94f1152145a6ad6e48991548b7642a"
+  },
+  "CauchyMoments/HahnDegree.lean": {
+    "sha256": "66dab1496832985cdaf10503c9dbfa95b730bc497155c5ada800c7b8044639d4",
+    "executable_token_sha256": "a96ec0eb11e086ac3d001376e6a3ece5d6c63118ccdde0574cbfcd0873a53a2b"
+  },
+  "CauchyMoments/HahnIdentification.lean": {
+    "sha256": "f10c5f955331d516febe41ed7646ec3fcdfbaa37c83e8dbd00c53d3541f82889",
+    "executable_token_sha256": "997663a43dc0506a962d0b33e0008dfcec3739f896ae47967a67d06459b36993"
+  },
+  "CauchyMoments/HahnRecurrence.lean": {
+    "sha256": "af6094601616cfb0f1e46c30b9256400f5f89e6a27b32719aa39c60562fad822",
+    "executable_token_sha256": "2f2ad907a6b6a77250ffb98850d85d190c950f081a0d001594cb1183e176f487"
+  },
+  "CauchyMoments/HahnReflection.lean": {
+    "sha256": "837f686575bd545daff03dde4c781662fe08769b68b0890697363a9d4ce38609",
+    "executable_token_sha256": "d3d1f2e7ffc45d612622160f98afbc8eef03c2b1c8db7a5110ed9b656e5a3ec9"
+  },
+  "CauchyMoments/HahnZeros.lean": {
+    "sha256": "46d1122f8c4f5bc4168aabc02d796cb5098bcc1961a21c60d74a4b00d33d93c3",
+    "executable_token_sha256": "54eff26cc7bd770d87e5699925e82ac8250184bc9e2d517d569ef26f5de41463"
+  },
+  "CauchyMoments/HermitianAbsoluteMoment.lean": {
+    "sha256": "0da41750300d2961daf30f6e5ce5dd4db1810b7490ad4a2744a4635f7d29f986",
+    "executable_token_sha256": "bf305affa7a5069560a3ae1bf07dd7aecc8f89baf979b96a0784438bd1f8874d"
+  },
+  "CauchyMoments/HermitianBorderCoordinates.lean": {
+    "sha256": "ddeb9848a1ef29bad506abc7bc58552749e2cf45ff549d87bb4b5a08fe12c2f9",
+    "executable_token_sha256": "d87fb112e7fecb091cbcbc0d522b5785143a0b0fa9f39bc919b87cf0d27f3191"
+  },
+  "CauchyMoments/HermitianBorderRadial.lean": {
+    "sha256": "bd3385bc9921cfb99121923eba8767f946e1165f2b9a7d98d3c123e195839b29",
+    "executable_token_sha256": "77ef4e5622ae329f1309953456ebe2bea7742be4c0e9a0c6d6179e5637cbde58"
+  },
+  "CauchyMoments/HermitianBorderSpectralIntegration.lean": {
+    "sha256": "acc8ce7ded99e63d9714601ec36b6eab8fdda4fee5dd76a938976008a6ad2ef2",
+    "executable_token_sha256": "486dfa7fa57e8bec197d455c93969680eb35251d4058fd5a294b76fa785d5db0"
+  },
+  "CauchyMoments/HermitianBorderSpectrum.lean": {
+    "sha256": "a4a58a5d6b0e2caeb77800092d6a6a862559065c7659ee0da02956ea86a3c9ee",
+    "executable_token_sha256": "1807b0cd1c4a743545ab3d8bb72dfede078df1249fd6f9c2903ed338d2117f63"
+  },
+  "CauchyMoments/HermitianCauchyBase.lean": {
+    "sha256": "9558c17f47386139901b2a04d72e9c03a8ad3bf3d41bc995c9f8f0ca259e4d34",
+    "executable_token_sha256": "254e539ce3b8ebd9f5bf3aeba11e66e3740e7890fd4a393a6312737d369b3189"
+  },
+  "CauchyMoments/HermitianCauchyMeasure.lean": {
+    "sha256": "956e7f32d7cff04c7ae7e6e2354fb6b9c9e5a156f558794093c7ad080852d560",
+    "executable_token_sha256": "0cc9398d57ddc780900c6a73b28ea121db7dfa029b7452de75b0a6d7fd5560d7"
+  },
+  "CauchyMoments/HermitianClassObservables.lean": {
+    "sha256": "ebf2809abf771c3d6c586a7d1e6bc7baec95c34fa8e4f6d9f8356792d9866c1c",
+    "executable_token_sha256": "d316f7261518c63ad2b45d115dfa090d8152aeaf78f45cb94032ff24435b25c9"
+  },
+  "CauchyMoments/HermitianComplexAlgebra.lean": {
+    "sha256": "c9b540db211f1bc3c796d331027d34da45691c6bddc0055ada8f7f5131d2e0a3",
+    "executable_token_sha256": "6009397e83287ab9a2bd9beaf70fbc04721c613d5bba7dd2e5d8dc7e00563a34"
+  },
+  "CauchyMoments/HermitianConjugation.lean": {
+    "sha256": "0c89b9b10ac8f54f97cc9e7433906f5435ef5125d2b077f52310187c999d5933",
+    "executable_token_sha256": "ce7eea44b29c0d2050ded4683d94fa50deb2c3c526e64c73a2c2745b5b2b97be"
+  },
+  "CauchyMoments/HermitianCoordinates.lean": {
+    "sha256": "636123022030fda46a1ec89865994bd3575a145344ce6a84339a825a51260c44",
+    "executable_token_sha256": "aa6eb51152eba84aad79861810a8b813db19fd9a9ecff4f1cb52658eeff02c8b"
+  },
+  "CauchyMoments/HermitianMatrixMoment.lean": {
+    "sha256": "06d01ddca3559c3fbb8362f5511fc48c807e257e127af7771b129f48f13c7916",
+    "executable_token_sha256": "3b2e1dfb13b8ab676d84900ab9a165ef5b5807ac412c373c59248eac54f72788"
+  },
+  "CauchyMoments/HermitianMeasureInvariance.lean": {
+    "sha256": "1c5aae926dac531d482552a0ba94509206c1bfc624ee0af84349a969f5df6eb1",
+    "executable_token_sha256": "1416a67d582e8adf6d3938f14d2aa28b04af4e758a6f0beaa4a294b9d0828d62"
+  },
+  "CauchyMoments/HermitianObservableMeasurability.lean": {
+    "sha256": "5868ceb0b41116cf7dbd5032bb3d7ac6969378d5cdf95dc747a57ee8b6459438",
+    "executable_token_sha256": "d2d2ab9b90d294a94550e8a19131da0e761f2d0751df2cdb03ddcb48f9bdebd2"
+  },
+  "CauchyMoments/HermitianRealMomentBridge.lean": {
+    "sha256": "7c2e29ffe956f29caf33cc06eb9871857ce0028facef581ebbf85c63934efef5",
+    "executable_token_sha256": "5a60e042cf1bdb5f14d96736548f99077728ff0a4a5a116e769e2b37bf885c1e"
+  },
+  "CauchyMoments/HermitianSpectralCoefficients.lean": {
+    "sha256": "46bea0acafe283f87bd1913d659d47537c2933f543c107f51505688c3f1097f2",
+    "executable_token_sha256": "bb25e6369e0624001493137fa6ecbef75538d8cd4768fb175ac6bbb2054bd876"
+  },
+  "CauchyMoments/HermitianSpectralFunctions.lean": {
+    "sha256": "e069ed3e702e35f76dadff2fd1d5ed6750c5e4aec6173987223b25126579d667",
+    "executable_token_sha256": "c3cfdd4788844ae62b7fb656db8cf58fd9af6fc91be76e2d23a8d8d8939c92f7"
+  },
+  "CauchyMoments/HermitianSpectralMeasure.lean": {
+    "sha256": "2fd1915a1b3dca36b6a83038252ec4ea3e292f7b60eccf0078a4141eb6a0b835",
+    "executable_token_sha256": "f75efb6004856b3d97d5bb084dd51b3a998d3e734f8795563d78d155276b22a8"
+  },
+  "CauchyMoments/InterlacingVandermonde.lean": {
+    "sha256": "8bf953f5123474b3181bb1a91fcd42b6e46521cf63b51d791d4dbc887bb2ecb3",
+    "executable_token_sha256": "a49872277e55ada76362937db6be7e34a0d8fba7dcbc640c081b0bf0092ead1d"
+  },
+  "CauchyMoments/IntervalRecurrence.lean": {
+    "sha256": "2afa8f5d3a93f742e1f85d989dcb89bf53b4c51f0f2f0c1844b1e58023720267",
+    "executable_token_sha256": "c6456a20e3fe90b468679f97ab1145c5a350aafb026567eaee5ec3aa72182d68"
+  },
+  "CauchyMoments/IntervalUniqueness.lean": {
+    "sha256": "1a879033556b87ad395e46714ddf7d0992fc235b19b1e61640f3c54aeda0b21f",
+    "executable_token_sha256": "ede9fae7fe00a065dff8551431b9770e043bf0d6e59d448607ed77aa047649e7"
+  },
+  "CauchyMoments/InverseGammaIntegral.lean": {
+    "sha256": "21b1a87ad5a422ac36db97f81d1dda58275b7ea19ee0378324cab470cc3f3bf8",
+    "executable_token_sha256": "13ce5adb060ac6eaff87bfb79fc9ceb7b0a19a1e173eb09e6f1612ba1dace84f"
+  },
+  "CauchyMoments/JacobiBesselAsymptotic.lean": {
+    "sha256": "f11739de232347bed9656df5185c6f40cb202169150362fa7211373379060539",
+    "executable_token_sha256": "09191f1fd4edd5a306aaa08a28ff02b6cc12a0dd96a1d29b47e41e2d4c3d4926"
+  },
+  "CauchyMoments/JacobiBesselError.lean": {
+    "sha256": "903fb8d50e8392d0472c7fe1f60c5e07a41f8b79109812c0b45ec1a5e6c2b371",
+    "executable_token_sha256": "4c34584933781e0adca6b838969850f938217333115de3f1eeb376a0130c1f07"
+  },
+  "CauchyMoments/JacobiBesselSeries.lean": {
+    "sha256": "76eef78e0d092073bbce25768690dedb041ed51d1f30a811769bf3644f6d512f",
+    "executable_token_sha256": "477ed294eb1199384b7645bef952bd2b13ed26596a6bbdfa1d209a94325c107c"
+  },
+  "CauchyMoments/JacobiBesselUniformLimit.lean": {
+    "sha256": "5035a460c7ade75e3bece9e1cbff9aa70e2331b6ca691aa94aeb032119b50d8c",
+    "executable_token_sha256": "d0e855638880896ac17421702d9c82b4edf75622c8e4c91cf5d918c5cb10bfc6"
+  },
+  "CauchyMoments/JacobiFallingRatio.lean": {
+    "sha256": "7ce4ea2ef9470615d9e70be4e3c40f8acb1144a82ec5722fa89065ae0dc61bd4",
+    "executable_token_sha256": "352920cfbcb58f037b7893e0e0fecf77e7f3af8490cc381c7a88857ee317cce2"
+  },
+  "CauchyMoments/JacobiReverseBound.lean": {
+    "sha256": "a2b47ae035389b9b7a6d13ae460acc6790aaa246d65fdbdea8c28fa87a784b01",
+    "executable_token_sha256": "3ad76dac57c802ab57f3c94582db9b6f4f8e8be0659f67d61b7bb6d4905338f0"
+  },
+  "CauchyMoments/JacobiReversePolynomial.lean": {
+    "sha256": "3ae0005359272818310cac0fa9a0392dd28f0982af8d356c69f196b6aec217d1",
+    "executable_token_sha256": "4891e920919754d5d57634db959d46c582bd2f49e780de2a64798ad3bd7bb015"
+  },
+  "CauchyMoments/MomentBasis.lean": {
+    "sha256": "fc1c0a61b8981258aa477546f622765831bdd8cc61e5654d327bb543eef59df8",
+    "executable_token_sha256": "1a539478145d9012498de2b9184ef39eec1b329d61ac2667fdc53a90eb492738"
+  },
+  "CauchyMoments/MomentHahnIdentification.lean": {
+    "sha256": "28ce35e6ec129c752b0aabc9c093ecf63f5c299b410d0578a019a409fda5ce23",
+    "executable_token_sha256": "9ccd9b9bd678aa3af2ecea80a490e1455648e6a865fb48d418d32748118d7ab6"
+  },
+  "CauchyMoments/MomentInitialValue.lean": {
+    "sha256": "fa9c96616ab8493d38bf1517309cc9e2e26e476612bae1bee9230fb4d754e1f9",
+    "executable_token_sha256": "5b59d3d084b159dd837709df2707bf36f56eddae2e993ccae2836356471b4a75"
+  },
+  "CauchyMoments/MomentRecurrence.lean": {
+    "sha256": "936706d830a70f76df8885c262dd2341e6927b1911161d36bb67fb3b16c8bf45",
+    "executable_token_sha256": "4d83fb7c3fb2cf849f3a37f8b322d90f13e3b41b13f4a1f5c34f228ca563fa52"
+  },
+  "CauchyMoments/MomentZeros.lean": {
+    "sha256": "be5b21b551582684e97da1905d2b0590f4bff8f59c6887374f1c9c6ccd1c4cd9",
+    "executable_token_sha256": "b295c2b084e368c368f1a382cdb70cc035b96c43228b1d7a1a137a3625e880bb"
+  },
+  "CauchyMoments/NormalizedMomentRecurrence.lean": {
+    "sha256": "80ce55338261654b86cf52104f2b320cae93a08e8f5aee0ad1695d23cd37ba29",
+    "executable_token_sha256": "d5f547a15d53924d8a861be09e35d750d2810a660ced8df331de59bee034265a"
+  },
+  "CauchyMoments/OrthogonalEnsemble.lean": {
+    "sha256": "2bf9a2040c2cac910fd05146cf648a82ef3347b6c1b0d008dad7064269251dc6",
+    "executable_token_sha256": "eb10b55cd0d8d2c87b66743c019bcfc82fd5fef2e55cf132357c95df5c378a7a"
+  },
+  "CauchyMoments/PhaseMobius.lean": {
+    "sha256": "1f86fae2cb965c69b9145c32b890ea0d0f6a7591ab065a73290204ce2a6d6e34",
+    "executable_token_sha256": "6d12aec66661fd18f301777629ecec5a3ed3b180f4f06fc16c3ceb07c37ca0f1"
+  },
+  "CauchyMoments/PolynomialShiftRoots.lean": {
+    "sha256": "69d1d7babbb944e03122de5da41579e3397cef19f2821519419c62079454df8b",
+    "executable_token_sha256": "66548365448fa6d050df815fc10132f6966c035170f3b96689d597ba35b8ca58"
+  },
+  "CauchyMoments/PolynomialUniqueness.lean": {
+    "sha256": "bffba0346e4158d73ef0008e2b984c25b4f757cbbe6af3f6f70fd30b721acccb",
+    "executable_token_sha256": "6a73c5d7871fc4f10e6368ce838a853240a95a054e56bd897160a4d7fd069c86"
+  },
+  "CauchyMoments/PositiveRational.lean": {
+    "sha256": "d42ce4b8d0a0f52558394af9aae822dd1b3b22e5c202eea76baa44d5e1ab6428",
+    "executable_token_sha256": "6f6d469d85b8f961c59c29385a4a4668b57a5463257135b2447adf78ef9c24ed"
+  },
+  "CauchyMoments/Proposition51.lean": {
+    "sha256": "1b10d648c75c05e0362c19b0e3f5c1cbaf4b7812bfd5333cf2f48ef24b03429a",
+    "executable_token_sha256": "7d7ecbdb7e44ea6c9feb964b3ea799e47f53b41f7430b86acfdbce28abebed49"
+  },
+  "CauchyMoments/Proposition63.lean": {
+    "sha256": "60189c33f9d05f0d423c0d5d060aeb11f0326b377c4bc58e46c6fb8abd8589ea",
+    "executable_token_sha256": "c7374eda33719ddaf553aee0ff6db71fe9e49730db52fcf4736d82ec0a668d0f"
+  },
+  "CauchyMoments/Proposition64.lean": {
+    "sha256": "ddcd4ddbb53ca9cfd2ee59a919be2e21cdb38ba6b75f3d4962439cc6ac7781e3",
+    "executable_token_sha256": "1fe323288c951f7ae77b96e9593b3e7a9701bfb06b799b3e8854a0ecadf57f0f"
+  },
+  "CauchyMoments/PseudoJacobiDensity.lean": {
+    "sha256": "969b76511457ea96b70a319170e0c7cf4fe0b76c87b85ab53bdd085b7b087b51",
+    "executable_token_sha256": "3eef79267e7d1f22592c9049a914ec0268cf5f0b463c07b6e173b9e81611685d"
+  },
+  "CauchyMoments/PseudoJacobiDerivative.lean": {
+    "sha256": "e3ba29f475b3e72b6a417ce5a0571ef34b6817d097968443b6f896d9bd6c0e66",
+    "executable_token_sha256": "751eb2ab73a4dc08d0dd3a91a9cf43fefd01fe9a9e683a0b0a9a359f881b6384"
+  },
+  "CauchyMoments/PseudoJacobiKernel.lean": {
+    "sha256": "a1caac481bb856d87f4f55f95be5d1397e32de0347d2d61f49050b843c46df95",
+    "executable_token_sha256": "a7388407b0fa7fb88ea430eb8ce1e4002d69be22b6530f0835e08f0b7be42ec0"
+  },
+  "CauchyMoments/PseudoJacobiMellin.lean": {
+    "sha256": "a9b7c9203958fcaca4a1998bce0e4e551ce15bd67f0418613a4e98e88dd16d62",
+    "executable_token_sha256": "d9dc7e0754a5a4b9f7e2b00d3ffaa6fbcae437db859afc700a33ee784cc215fb"
+  },
+  "CauchyMoments/PseudoJacobiMoment.lean": {
+    "sha256": "af201748c81c882c02860c59b902f215b28602e41a53e86ff6677c5abb331513",
+    "executable_token_sha256": "0d51fd94dbdd72a4f5ccc2fb774515392b60e74de20b666282c35d8408705142"
+  },
+  "CauchyMoments/PseudoJacobiNorm.lean": {
+    "sha256": "785a21b620f7111f5aef371f89372ed563bb9d0760f7f63b5779cdaa9a4afdaa",
+    "executable_token_sha256": "bd780016363bf4833a80b79480b335c8a6b202b72532603320ca85f49635dbde"
+  },
+  "CauchyMoments/PseudoJacobiOrthogonality.lean": {
+    "sha256": "1a36c15a51d26517bd098945ecbae8329e85941348866e9a58383106914c2ca9",
+    "executable_token_sha256": "4c1c0cfc5f51cbec09bb495f3fdb0e32d58a2de020bd597655ffae6ed7df7e9f"
+  },
+  "CauchyMoments/PseudoJacobiPolynomial.lean": {
+    "sha256": "5299c97dcc00c77d6484cefc160389bc8369a28d863b7966a85f91e316e58728",
+    "executable_token_sha256": "5e23ab875a779c800813e7c94b58eb7b14447f1fb90324c1bd52ade0531cb433"
+  },
+  "CauchyMoments/PseudoJacobiProductODE.lean": {
+    "sha256": "554f415f83574734564c89bf5fcbff73a125c886fdca37bc840a2d03563dd150",
+    "executable_token_sha256": "99f89f0bfcb850e275562fc1268e0ac494783af0b6ca2fd2aed345a6f1f75ea6"
+  },
+  "CauchyMoments/PseudoJacobiRecurrence.lean": {
+    "sha256": "09c64561a005f0e9b5e9c86197737ff3084b3f2f5e162047749e6d252569b277",
+    "executable_token_sha256": "9e61000904b9927e8c67f545f24c557be59391fb2f20c030396a965b7503cfd9"
+  },
+  "CauchyMoments/PseudoJacobiSource.lean": {
+    "sha256": "4e40b7a93b534dadd3a8a41dcf8fd939bfff5c9ef927a992e3586b5eefb7e77f",
+    "executable_token_sha256": "5da1eced94bba7c9e2737142bbef4300f690868459d19504d4d8b8f987be20af"
+  },
+  "CauchyMoments/QuadraticBeta.lean": {
+    "sha256": "f2e8ef63d9990f92e00082cbef843de12c1bfa99e2b297d36d7c135e60168851",
+    "executable_token_sha256": "2e78c46420e13da8f43a64c2271fbdbae8cbbeff95f1d77b294df2e86c95865e"
+  },
+  "CauchyMoments/RationalKernel.lean": {
+    "sha256": "00e4d057c2283d65e589bff12a9e89130bbabbd944217895714b61a060d63259",
+    "executable_token_sha256": "6ac7e520b0f1e4cae4199049fa08eaceb411de2a345b6f8ee16ce05658484e52"
+  },
+  "CauchyMoments/RationalPolynomialFamilies.lean": {
+    "sha256": "6864f78fd5c838cacffd860e6340fb081d112e1a28ea2dcf953045899a98b539",
+    "executable_token_sha256": "60568432853fcf9d7380b0be9fcbc7b6cb5414e0e80139c5eaa20b04fd9d318c"
+  },
+  "CauchyMoments/RealBessel.lean": {
+    "sha256": "0c28cf2bec6cb79a397bd3adf0a43b818a430241ce3e00811eb8b25bf3e6712f",
+    "executable_token_sha256": "f18ed6ca88942f6a485f252040527dbcf57bd9588c7b1b2fe73889f3cb5941f2"
+  },
+  "CauchyMoments/RealMoment.lean": {
+    "sha256": "45fc4e6083af9df2e2fec057d7c494e89c334d2a7cf98b56c4d5b5ae3da89851",
+    "executable_token_sha256": "870ce30f485c9d3827f0a1aab9b341549d6b6bc1e9000b9cb79bc46a4a497f91"
+  },
+  "CauchyMoments/RealQuadraticPower.lean": {
+    "sha256": "5eb428d8521ceecb0f6a9f09c48ee8d405f1618ddb48adb485000a851b3a108e",
+    "executable_token_sha256": "208214c55c4d7cb91e2df4ae890a063bddc2a64a8c80f4621271aac65bcb6b19"
+  },
+  "CauchyMoments/ScaledCauchyDensity.lean": {
+    "sha256": "1383e1db5efa5c3e4f2d6dd4155923ee778f465838396c9a8e1882e37b0a72f3",
+    "executable_token_sha256": "8955b8595a3608f99537a92edc5cee3fcae4f958afd6764dcdaa7eaa717fa802"
+  },
+  "CauchyMoments/ScaledMoment.lean": {
+    "sha256": "18df3ec5d40f04a8b28f2d3884b95be7a911369b64020e12d89b92b38f3989ed",
+    "executable_token_sha256": "dc2b554d7bedbf1b519ef55a382c017cd31ce9ffa74294aa079adb6f523661cf"
+  },
+  "CauchyMoments/ScaledPolynomialWronskian.lean": {
+    "sha256": "00b1205f2c22befd3ba56caf5eabe3657d570d2043e4a6e0c852b601fb5ab8ec",
+    "executable_token_sha256": "f53902cbeb64963a6184e3906f30c11e2e14a63c328c8cdb747c9895588cd3f3"
+  },
+  "CauchyMoments/SecularIntegration.lean": {
+    "sha256": "0a4975d0ac9538c417e130b017744fbfa51968ee0e7615957f5b759c32352d30",
+    "executable_token_sha256": "0a91b37b11526ce48450762f5693d548a1b2b3d136b9d72f0b7f6877680fd6a0"
+  },
+  "CauchyMoments/SecularInterlacing.lean": {
+    "sha256": "91a2db0bdc9458a68d70fa4690e42154105a7d56be19059b1c33dffffe58292e",
+    "executable_token_sha256": "6c4858a7a1c2859ef0206037865bdfd8f929da0f64dd5b551e467b482b1124ba"
+  },
+  "CauchyMoments/SecularJacobian.lean": {
+    "sha256": "eb1bb50a866cb0993de52aec3282f4ec00c08efcc0a185dc9086e3e6790f3466",
+    "executable_token_sha256": "9fbc5bfc8aff17c245cc69b857ebc4bd291310f440f0b3b7a4d2541805b7ff8e"
+  },
+  "CauchyMoments/SymmetricChamberIntegration.lean": {
+    "sha256": "44503622154a1fdd756a4863f1847ed60a49693cb8731ff2395bed104274e448",
+    "executable_token_sha256": "5847a4f209655541eeabf7329dddbec33a680ed77f6117529ac8f941b0247500"
+  },
+  "CauchyMoments/Theorem61.lean": {
+    "sha256": "04172f7bf93cc16c995703f63870c32d8934262f3b1873d6d24ba81a08efec33",
+    "executable_token_sha256": "806632a677964688244d7895422eab71726255e8c7865e74671e98d34e06a07e"
+  },
+  "CauchyMoments/Theorem62.lean": {
+    "sha256": "5dfc7e8493f98cc629f22435405383e982e41f49a58f2d0daa15fa7d1d9f04f2",
+    "executable_token_sha256": "f41ea3e450c2930cabb4f6930b30e584c6f978c56577d17cb6f8a2942af92b74"
+  },
+  "CauchyMoments/UnitaryDiagonalization.lean": {
+    "sha256": "cc5a59e34a02722fd5d17a653766e8a4fc20eae8c740b0e75b08abb170945496",
+    "executable_token_sha256": "60e68f543552d98d3747d92641c4d782001f51a9b3294d0201d5fa61f1419975"
+  },
+  "CauchyMoments/WeightedPolynomialMoment.lean": {
+    "sha256": "bc7f4c69df7f56fff56e729a509d06c8ac779417d8044c7f9d2f458884333c46",
+    "executable_token_sha256": "a126c23b1da74c85b1ae138364a2ad52d02978b22e1481478197a3431955ccf4"
+  },
+  "CauchyMoments/WeylConstants.lean": {
+    "sha256": "521885e3612bd20400facc914da6248872551f467bc8c924da1198d1915e73a1",
+    "executable_token_sha256": "a3d3fb1941042ee6ef197f312b5636548501f8ff4563cfc65edf712511f6c0b5"
+  },
+  "CauchyMoments/WeylIntegration.lean": {
+    "sha256": "859c013cd8ccd963b64818ba539aeae53f6f5fd39765e8b6483b5d2b388452fb",
+    "executable_token_sha256": "7989803a80b89a060c14ebad0dc4af8fe409af777f815cb4479d9860e6ef3900"
+  },
+  "CauchyMoments/WeylInterlacingIntegration.lean": {
+    "sha256": "6052ac426f2d042a2f1d61a95819ebc2f18d6718db746dca2b58bdaae6257c93",
+    "executable_token_sha256": "799652e679fc07163f077d73d2732cb96023bb4e43efad6e99158887d12a193a"
+  },
+  "CauchyMoments/WeylJacobian.lean": {
+    "sha256": "d119f71161061fa98f5aeeaeacb7b53e3a143e5788a5b101f55b7f01c5c60ded",
+    "executable_token_sha256": "564c74d44a8b9b7176796802dfcad12bacbb2aa3b74ec72f6dda9f55b3b780f4"
+  },
+  "CauchyMoments.lean": {
+    "sha256": "fb81138a6ec039d4152e8a69fb20abf5a762439e10ca3d368768807c9b4357fa",
+    "executable_token_sha256": "b011c1bff57ef86ae3b4173c731fd5fb80e5b9681fd4fe4a62e44742baf530fc"
+  },
+  "comparators/ComparatorChecks/Challenge.lean": {
+    "sha256": "a77db2e733b57a688c2ed28750d78b12eeeef2deb8b7398c9035925d103fbffa",
+    "executable_token_sha256": "3ed5fe393973b72cc30917c45d447a9c3f638a7a5b64991469514fd37721ea90"
+  },
+  "comparators/ComparatorChecks/Solution.lean": {
+    "sha256": "372bc0b976d2aa67cc0fdc7f9cb24188063f147b736485bf1063376743dce004",
+    "executable_token_sha256": "4e6564ce90d269044ff964cc92b812c9d35663a85a7127ce5bbbafb5225dec1d"
+  },
+  "verification/Check.lean": {
+    "sha256": "1b7310736a07f29f74401c35f00a450f780be15d66968635db1825cff178b546",
+    "executable_token_sha256": "d7f42c24e24fe86054cc789db7608516973cd5777c87f95aaebb5857b99abecf"
+  }
+}

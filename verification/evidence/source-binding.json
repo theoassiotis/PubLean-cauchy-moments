@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "mathematical_source_sha256": "2b89c0ffa46da4a9ada586b3564f7852fffa9db1952f5035fdff46d45ee70e80",
+  "compared_lean_files": 159,
+  "comment_cleaned_files": 18,
+  "executable_token_mismatches": 0,
+  "noncomment_character_layout_mismatches": 0,
+  "comparator_module_names_preserved": true,
+  "path_mapping": {
+    "ComparatorChecks/": "comparators/ComparatorChecks/"
+  },
+  "historical_config_sha256": "0d87f69d25eacc598d14ace22d63ad6bb6fba10892f7627891040cd8f28c39ef",
+  "candidate_config_sha256": "0d87f69d25eacc598d14ace22d63ad6bb6fba10892f7627891040cd8f28c39ef",
+  "toolchain_and_dependency_lock_bytes_preserved": true,
+  "evidence_scope": "Historical verdicts bound by executable-source and configuration identity. Candidate build and Comparator execution are not rerun."
+}
