@@ -636,7 +636,7 @@
     "executable_token_sha256": "4e6564ce90d269044ff964cc92b812c9d35663a85a7127ce5bbbafb5225dec1d"
   },
   "verification/Check.lean": {
-    "sha256": "1b7310736a07f29f74401c35f00a450f780be15d66968635db1825cff178b546",
-    "executable_token_sha256": "d7f42c24e24fe86054cc789db7608516973cd5777c87f95aaebb5857b99abecf"
+    "sha256": "4957410e1965eeea5fbec3ad6ccb1067f6a92666790c32244c88ae4ef0cdeeab",
+    "executable_token_sha256": "24f0041295055deac3c555380eb80fd456aeedbd611b40bc323769c026740c89"
   }
 }

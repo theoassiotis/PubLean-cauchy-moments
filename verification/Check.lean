@@ -1,4 +1,5 @@
 module
+import CauchyMoments
 import ComparatorChecks.Solution
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
